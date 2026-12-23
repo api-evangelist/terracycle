@@ -64,5 +64,93 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Terracycle is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/terracycle
+TerraCycle is a global leader in recycling the unrecyclable, offering free and paid programs that turn hard‑to‑recycle waste into reusable materials. The company partners with brands, schools, offices, and communities worldwide to collect and up‑cycle items that typically end up in landfills, aiming to eliminate waste through innovative circular solutions.
+
+**Areas:** Company · Recycling · Sustainability · WasteManagement · CircularEconomy
+
+## Terracycle on APIs.io
+
+Everything profiled for Terracycle is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/terracycle/](https://apis.io/providers/terracycle/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Terracycle API](https://apis.io/apis/terracycle/terracycle-api/) — Public API for Terracycle enabling integration with collection programs, shipments, brigades, and statistics.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Terracycle Domain Security](https://apis.io/security/terracycle/terracycle-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.terracycle.com/en-AU)
+- [Documentation](https://help.terracycle.com/)
+- [Getting started](https://www.terracycle.com/en-US/pages/getting-started)
+- [Support](https://help.terracycle.com/hc/en-us)
+- [Blog](https://blog.terracycle.com)
+- [Terms of service](https://www.terracycle.com/en-US/pages/terms-of-use)
+- [Privacy policy](https://www.terracycle.com/en-US/pages/privacy-policy)
+- [GitHub](https://github.com/TerraCycle)
+
+## API Evangelist rating
+
+**Kin Score 19.5** — emerging · rubric 0.27.0 · scored 2026-12-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 5.3 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 21.1 |
+
+**Agent readiness 9.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/terracycle/](https://apis.io/providers/terracycle/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Terracycle: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/terracycle/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
